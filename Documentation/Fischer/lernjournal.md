@@ -1,6 +1,6 @@
-# Lernjournal
+# Lernjournal 13.11.2026 Tag 1
 
-## 13.11.2026 Tag 1
+## CALMS
 CALMS, steht für Culture, Automation, Lean, Measurement, Sharing.
 Wobei Lean oft als optional betrachtet wird, deswegen mehrheitlich CAMS.
 
@@ -24,3 +24,8 @@ Entscheidungen treffen die basieren auf Metriken. Quantifizierbare Daten liefern
 Hauptpunkt von den anderen Lernen. Knowledge Sharing. Probleme und Lernerfahrungen dokumentieren und präsentieren.
 Bei uns im Betrieb habe ich oft Präsentationen, momentan gerade über einen Monitoring Stack den ich implementiert habe.
 
+## The three ways 
+
+### The first way: System Thinking 
+
+## Fazit Schultag
