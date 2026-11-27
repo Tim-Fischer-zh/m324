@@ -1,4 +1,3 @@
-
 - [CALMS Modell](#calms-modell)
 - [The Three Ways](#the-three-ways)
 
@@ -17,7 +16,7 @@ Reibung und des Zeitaufwandes in einzelnen Zwischenschritten.
 
 ## (A)utomation
 
-Viele der repetitiven Aufgaben des *Ops* Teams können automatisiert
+Viele der repetitiven Aufgaben des _Ops_ Teams können automatisiert
 werden. Dazu können unter anderem CI/CD-Pipelines verwendet werden.
 Diese können beispielsweise Testing, Deployment und Monitoring
 automatisieren und so selbst komplexe Rollouts extrem vereinfachen.
@@ -73,18 +72,18 @@ gegebenenfalls auch formulieren können.
 - **Continual Learning and Experimentation:**
   Eine Kultur, in der man experimentieren und Risiken eingehen darf und aus Fehlern lernt, zum Beispiel mit Blameless Postmortems. Verbesserungen bekommen bewusst Zeit.
 
-
 Wichtige Erkenntnisse:
 
 - **Die Reihenfolge baut aufeinander auf**. Ohne Flow (Systems Thinking) kann Feedback nicht verstärkt werden (Amplify Feedback Loops) und ohne Feedback kann keine kontinuierliche Verbesserung stattfinden (Continual Learning and Experimentation).
 - **Die drei Wege sind kein Tool sondern Prinzipien**. Toold wie CI/CD-Pipelines oder Monitioring helfen bei der Umsetzung, ersetzen sie aber nicht. Sie wirken nur wenn Kultur und Prozessse dazu passen.
-- **Optimiert wird das Gesamtsystem, nicht einzelen Teams**. Lokale Optimierung verschiebt  den Engpass nur. Der Fokus gehört auf den Bottleneck (Theory of Constraints).
+- **Optimiert wird das Gesamtsystem, nicht einzelen Teams**. Lokale Optimierung verschiebt den Engpass nur. Der Fokus gehört auf den Bottleneck (Theory of Constraints).
 - **Arbeit muss sichtbar sein** Zum Beispiel mit Kanban Boards. Was man nicht sieht, kann man weder steuern noch verbessern.
 - **Qualität ensteht an der Quelle**. Fehler sollen nicht weitergegeben werden, sondern an der Quelle behoben werden und nicht erst in der Produktion
 - **Fehlerkultur braucht Rückhalt** Wer für Fehler bestraft wird, verheimlicht sie, und dann funktionieren Feedback und Lernen nicht. Dazu gehören Blameless Postmortems und Unterstützung vom Management.
 - **Verbesserung braucht eingelplante Zeit** Sonst verdrängt das Tagesgeschäft sie, zum Beispiel wenn technische Schulden nie abgebaut werden.
 
 # Fallstudie: Die DevOps-Transformation von TechnNova Solutions
+
 TechNova Solutions, ein mittelständisches Softwareunternehmen mit 250 Mitarbeitenden, spezialisiert auf die Entwicklung von Kundenbeziehungsmanagement-Systemen, stand vor erheblichen Herausforderungen. Zunehmende Marktkonkurrenz und sich schnell ändernde Kundenanforderungen führten zu Problemen.
 
 Die Entwicklungszyklen waren lang. Neue Features kamen oft erst nach sechs Monaten oder später auf den Markt. Kundenrückmeldungen konnten nicht schnell genug umgesetzt werden. Die Qualität der Software litt unter der Trennung zwischen Entwicklungs- und Betriebsteams.
@@ -98,19 +97,27 @@ Nach 18 Monaten stieg die Deployment-Frequenz von halbjährlichen Releases auf w
 # Aufgaben
 
 ## 1. Verständnis CALMS
-- Culture: Geschäftsleitung entschied sich für Workshops und Teambuilding-Aktivitäten.
-- Automation: Einführung einer CI/CD-Piepliine,
-- Lean: In der Fallstudie wurden keine Hinweise auf Lean-Praktiken gefunden.
-- Measurement: Deployment-Frequenz, Lead Time und MTTR erhoben.
-- Sharing: Wissensaustausch via Wiki, interne Lernforamte und ERfahrungsberichte
+
+- **Culture:** Geschäftsleitung entschied sich für Workshops und Teambuilding-Aktivitäten.
+- **Automation:** Einführung einer CI/CD-Pipeline,
+- **Lean:** In der Fallstudie wurden keine Hinweise auf Lean-Praktiken gefunden.
+- **Measurement:** Deployment-Frequenz, Lead Time und MTTR erhoben.
+- **Sharing:** Wissensaustausch via Wiki, interne Lernforamte und ERfahrungsberichte
 
 ## 2. Verständnins The Three Ways
+
 - **Systems Thinking:** Einführung von Kanban-Boards
-- **Amplify Feedback Loops:**  Feedback konnte schneller umgesetzt werden, Kundenzufriedenheit verbesserte sich.
+- **Amplify Feedback Loops:** Feedback konnte schneller umgesetzt werden, Kundenzufriedenheit verbesserte sich.
 - **Continual Learning and Experimentation:** Wissensaustausch via Wiki, interne Lernformate und Erfahrungsberichte.
+
 ## 3. Vergleich
 
-|
+| gemeinsame Idee                  | CALMS-Bezug      | Three Ways-Bezug                                     | Beispiel aus Fallstudie                                                                                     | eigene Einschätzung                                                |
+| -------------------------------- | ---------------- | ---------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| Zusammenarbeit zwischen Teams    | Culture, Sharing | Feedback Loops, Continual Learning & Experimentation | Workshops & Teambuilding-Aktivitäten, Wissensaustausch via Wiki, interne Lernformate und Erfahrungsberichte | Sehr wichtig, da ohne Zusammenarbeit keine Optimierung möglich ist |
+| Automatisierung & Fehlerbehebung | Automation       | Amplify Feedback Loops                                | Einführung einer CI/CD-Pipeline sowie Messung von Deployment-Frequenz, Lead Time und MTTR                   | Wichtig, um Fehler schneller zu erkennen und zu beheben.            |
+| Optimierung der Prozesse         | Lean | Systems Thinking | Einführung von Kanban-Boards, Messung von Deployment-Frequenz, Lead Time und MTTR | Sehr wichtig, um Engpässe zu erkennen und Prozesse zu optimieren. |
+
 
 ## 4. Bewertung der Transformation
 
