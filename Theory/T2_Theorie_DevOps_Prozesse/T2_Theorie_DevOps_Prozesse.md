@@ -43,9 +43,17 @@ Dies kann auch durch eine Beta Software gelingen, das Ziel ist nicht nur die Sof
 
 ### 7. Wartung
 In der Wartung ist es wichtig das die Software einen effektiven Observability Stack hat, damit Fehler ob Technisch oder Fachlich frühzeitig auffallen und die Entwickler Verbesserungen liefern können. Kontinuierliche Wartung und Unterstützung sind notwendig!
+
+
+
+## DevOps Life Cycle
+![DevOps](DevOps_lifecycle.png)
+> Abbildung [IBM](https://www.ibm.com/think/topics/devops-lifecycle)
 # Quellen
 
 | Quelle | Abgerufen am | 
 |----|----| 
 | https://www.ibm.com/think/topics/sdlc | 27.11.2026 |
+| https://medium.com/@jilvanpinheiro/software-development-life-cycle-sdlc-phases-40d46afbe384 | 27.11.2026 |
+| https://www.ibm.com/think/topics/devops-lifecycle | 27.11.2026 |
 
