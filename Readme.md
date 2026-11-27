@@ -23,3 +23,6 @@ Ordner [Code](Code/).
 
 ## Kanban
 [Project](https://github.com/Tim-Fischer-zh/m324/projects)
+
+## Git
+```git pull --rebase --autostash ```
