@@ -7,7 +7,7 @@
 
 Die Kultur zwischen und in den Teams ist eine wichtige Sache. Die
 Teams (Dev und Ops) müssen aktiv zusammenarbeiten und Entscheidungen
-in Hinsicht auf interne und übergreifende Prozesse (zbsp. Rollouts)
+hinsichtlich interner und übergreifender Prozesse (z.B. Rollouts)
 transparent und in Kollaboration treffen.
 
 Ziel ist der Konsens im Zusammenhang mit der Vorgehensweise und die
@@ -16,7 +16,7 @@ Reibung und des Zeitaufwandes in einzelnen Zwischenschritten.
 
 ## (A)utomation
 
-Viele der repetitiven Aufgaben des _Ops_ Teams können automatisiert
+Viele der repetitiven Aufgaben des _Ops_-Teams können automatisiert
 werden. Dazu können unter anderem CI/CD-Pipelines verwendet werden.
 Diese können beispielsweise Testing, Deployment und Monitoring
 automatisieren und so selbst komplexe Rollouts extrem vereinfachen.
@@ -26,7 +26,7 @@ reellen Zweck erfüllen.
 
 ## (L)ean
 
-Zusätzlich zu immerneuen Funktionen ist es auch wichtig, dass das
+Zusätzlich zu immer neuen Funktionen ist es auch wichtig, dass das
 Produkt laufend optimiert wird. Diese Optimierung kann mittels
 Refactoring oder durch die Entfernung kaum verwendeter Features
 erreicht werden.
@@ -40,7 +40,7 @@ wie Rollouts beschleunigen können.
 
 Wichtige Informationen für die Optimierung können aus Metriken
 gezogen werden. Solche Metriken können sowohl zu einzelnen Schritten
-in der Enticklung oder Rollout, sowie im Betrieb gesammelt werden. So
+in der Entwicklung oder im Rollout als auch im Betrieb gesammelt werden. So
 gibt es etwa die **Prozessmetriken**, **Betriebsmetriken** und die
 **Business-Metriken**, die auf einzelne Aspekte eines Projektes
 eingehen.
@@ -51,10 +51,9 @@ Optimierung des Projekts oder der Abläufe.
 ## (S)haring
 
 Der aktive Austausch zwischen den Teams oder einzelnen Mitgliedern
-ist wichtig, um die Wiederholung von Fehlern zu vermeiden und um von
-einander zu lernen. Dazu sollen etwaige Fehlentscheidungen oder
+ist wichtig, um die Wiederholung von Fehlern zu vermeiden und um voneinander zu lernen. Dazu sollen etwaige Fehlentscheidungen oder
 bekannte Probleme aktiv dokumentiert und im konstruktiven Umfeld
-diskuttiert werden.
+diskutiert werden.
 
 Für eine produktive Arbeitsumgebung ist es wichtig, dass die
 Teammitglieder mit konstruktiver Kritik umgehen können und diese
@@ -68,21 +67,21 @@ gegebenenfalls auch formulieren können.
   Man optimiert den ganzen Weg von der Idee bis zum Betrieb und nicht einzelne Silos (Abteilungen oder Teams). Mittel dazu sind kleine Batches, WIP-Limits, CI/CD und das Ziel, keine Fehler an die nächste Stufe weiterzugeben.
 - **Amplify Feedback Loops:**
   Schnelle Rückmeldungen von rechts nach links, also vom Betrieb zur Entwicklung, etwa durch Monitoring, automatisierte Tests und Alerting. So werden Probleme früh erkannt und an der Quelle behoben.
-  Wünsche und Probleme von Ops & Kunden sollen zu Dev und den Business-Entscheidungen zurückfliessen
+  Wünsche und Probleme von Ops & Kunden sollen zu Dev und den Business-Entscheidungen zurückfliessen.
 - **Continual Learning and Experimentation:**
   Eine Kultur, in der man experimentieren und Risiken eingehen darf und aus Fehlern lernt, zum Beispiel mit Blameless Postmortems. Verbesserungen bekommen bewusst Zeit.
 
 Wichtige Erkenntnisse:
 
-- **Die Reihenfolge baut aufeinander auf**. Ohne Flow (Systems Thinking) kann Feedback nicht verstärkt werden (Amplify Feedback Loops) und ohne Feedback kann keine kontinuierliche Verbesserung stattfinden (Continual Learning and Experimentation).
-- **Die drei Wege sind kein Tool sondern Prinzipien**. Toold wie CI/CD-Pipelines oder Monitioring helfen bei der Umsetzung, ersetzen sie aber nicht. Sie wirken nur wenn Kultur und Prozessse dazu passen.
-- **Optimiert wird das Gesamtsystem, nicht einzelen Teams**. Lokale Optimierung verschiebt den Engpass nur. Der Fokus gehört auf den Bottleneck (Theory of Constraints).
-- **Arbeit muss sichtbar sein** Zum Beispiel mit Kanban Boards. Was man nicht sieht, kann man weder steuern noch verbessern.
-- **Qualität ensteht an der Quelle**. Fehler sollen nicht weitergegeben werden, sondern an der Quelle behoben werden und nicht erst in der Produktion
-- **Fehlerkultur braucht Rückhalt** Wer für Fehler bestraft wird, verheimlicht sie, und dann funktionieren Feedback und Lernen nicht. Dazu gehören Blameless Postmortems und Unterstützung vom Management.
-- **Verbesserung braucht eingelplante Zeit** Sonst verdrängt das Tagesgeschäft sie, zum Beispiel wenn technische Schulden nie abgebaut werden.
+- **Die Reihenfolge baut aufeinander auf:**. Ohne Flow (Systems Thinking) kann Feedback nicht verstärkt werden (Amplify Feedback Loops) und ohne Feedback kann keine kontinuierliche Verbesserung stattfinden (Continual Learning and Experimentation).
+- **Die drei Wege sind kein Tool, sondern Prinzipien:**. Tools wie CI/CD-Pipelines oder Monitoring helfen bei der Umsetzung, ersetzen sie aber nicht. Sie wirken nur, wenn Kultur und Prozesse dazu passen.
+- **Optimiert wird das Gesamtsystem, nicht einzelne Teams:**. Lokale Optimierung verschiebt den Engpass nur. Der Fokus gehört auf den Bottleneck (Theory of Constraints).
+- **Arbeit muss sichtbar sein:** Zum Beispiel mit Kanban-Boards. Was man nicht sieht, kann man weder steuern noch verbessern.
+- **Qualität entsteht an der Quelle**. Fehler sollen nicht weitergegeben werden, sondern an der Quelle behoben werden und nicht erst in der Produktion
+- **Fehlerkultur braucht Rückhalt:** Wer für Fehler bestraft wird, verheimlicht sie, und dann funktionieren Feedback und Lernen nicht. Dazu gehören Blameless Postmortems und Unterstützung vom Management.
+- **Verbesserung braucht eingeplante Zeit:** Sonst verdrängt das Tagesgeschäft sie, zum Beispiel wenn technische Schulden nie abgebaut werden.
 
-# Fallstudie: Die DevOps-Transformation von TechnNova Solutions
+# Fallstudie: Die DevOps-Transformation von TechNova Solutions
 
 TechNova Solutions, ein mittelständisches Softwareunternehmen mit 250 Mitarbeitenden, spezialisiert auf die Entwicklung von Kundenbeziehungsmanagement-Systemen, stand vor erheblichen Herausforderungen. Zunehmende Marktkonkurrenz und sich schnell ändernde Kundenanforderungen führten zu Problemen.
 
@@ -102,9 +101,9 @@ Nach 18 Monaten stieg die Deployment-Frequenz von halbjährlichen Releases auf w
 - **Automation:** Einführung einer CI/CD-Pipeline,
 - **Lean:** In der Fallstudie wurden keine Hinweise auf Lean-Praktiken gefunden.
 - **Measurement:** Deployment-Frequenz, Lead Time und MTTR erhoben.
-- **Sharing:** Wissensaustausch via Wiki, interne Lernforamte und ERfahrungsberichte
+- **Sharing:** Wissensaustausch via Wiki, interne Lernformate und Erfahrungsberichte
 
-## 2. Verständnins The Three Ways
+## 2. Verständnis der Three Ways
 
 - **Systems Thinking:** Einführung von Kanban-Boards
 - **Amplify Feedback Loops:** Feedback konnte schneller umgesetzt werden, Kundenzufriedenheit verbesserte sich.
@@ -112,7 +111,7 @@ Nach 18 Monaten stieg die Deployment-Frequenz von halbjährlichen Releases auf w
 
 ## 3. Vergleich
 
-| gemeinsame Idee                  | CALMS-Bezug      | Three Ways-Bezug                                     | Beispiel aus Fallstudie                                                                                     | eigene Einschätzung                                                |
+| gemeinsame Idee                  | CALMS-Bezug      | Three-Ways-Bezug                                     | Beispiel aus Fallstudie                                                                                     | eigene Einschätzung                                                |
 | -------------------------------- | ---------------- | ---------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
 | Zusammenarbeit zwischen Teams    | Culture, Sharing | Feedback Loops, Continual Learning & Experimentation | Workshops & Teambuilding-Aktivitäten, Wissensaustausch via Wiki, interne Lernformate und Erfahrungsberichte | Sehr wichtig, da ohne Zusammenarbeit keine Optimierung möglich ist |
 | Automatisierung & Fehlerbehebung | Automation       | Amplify Feedback Loops                                | Einführung einer CI/CD-Pipeline sowie Messung von Deployment-Frequenz, Lead Time und MTTR                   | Wichtig, um Fehler schneller zu erkennen und zu beheben.            |
@@ -121,12 +120,11 @@ Nach 18 Monaten stieg die Deployment-Frequenz von halbjährlichen Releases auf w
 
 ## 4. Bewertung der Transformation
 
-**Kürzere Release-Zyklen**: Die Einführung von wöchentlichen Releases im Vergleich zu den vorher halbjählrichen Releases zeigt eine signifikante Verbesserung in der Softwarebereitstellung. Dies ermöglicht eine schnellere Reaktion auf Kundenfeedback und Marktanforderungen.
-first way & lean
+**Kürzere Release-Zyklen**: Die Einführung von wöchentlichen Releases im Vergleich zu den vorher halbjährlichen Releases zeigt eine signifikante Verbesserung in der Softwarebereitstellung. Dies ermöglicht eine schnellere Reaktion auf Kundenfeedback und Marktanforderungen.
 
-**Teambuilding und Workshops**: Die Zusammenarbeit zwischen uden Teams wurde durch gezielte Workshops und Teambuilding-Maßnahmen gestärkt. Die Einführung von Kanban-Boards hilft, die Arbeit sichtbar zu machen und Engpässe zu identifizieren.
+**Teambuilding und Workshops**: Die Zusammenarbeit zwischen den Teams wurde durch gezielte Workshops und Teambuilding-Massnahmen gestärkt. Die Einführung von Kanban-Boards hilft, die Arbeit sichtbar zu machen und Engpässe zu identifizieren.
 
 ## 5. Transfer
 
-In unserem Betrieb haben wir eine interne Zeiterfassung (Extranet), dieses basiert auf drei verschiedenen Repositories (Core, Account, Notification). Diese Repositories werden vom gleichen Team betreut. Da viele Tasks gleichzeitig in den verschiedenen Repositories bearbeitet werden, ist es schwierig, die Arbeit zu koordinieren und den Überblick zu behalten. Dazu kommen noch die teilweisen Abhängigkeiten zwischen den Tasks. 
-Dies führt immer wieder zu Verzögerungen (Bottleneck), da die verschiedenen Tasks abhängig  .
+In unserem Betrieb haben wir eine interne Web-Applikation (Extranet) zur Erfassung von Arbeitszeiten, Noten etc. Diese basiert auf drei verschiedenen Repositories (Core, Account, Notification). Diese Repositories werden vom gleichen Team betreut. Da viele Tasks gleichzeitig in den verschiedenen Repositories bearbeitet werden, ist es schwierig, die Arbeit zu koordinieren und den Überblick zu behalten. Dazu kommen noch die teilweisen Abhängigkeiten zwischen den Tasks und schlussendlich das Mergen in den Main-Branch (Tests grün -> Merge in Staging -> Tests grün -> Merge in Production).
+Dies führt immer wieder zu Verzögerungen (Bottleneck), da die verschiedenen Tasks unterschiedliche Abhängigkeiten aufweisen. Da neue Tasks wieder aus dem Main Branch abgezweigt werden, kann es vorkommen, dass ein Task, der in einem Repository fertiggestellt wurde, in einem anderen Repository noch nicht fertig ist.
