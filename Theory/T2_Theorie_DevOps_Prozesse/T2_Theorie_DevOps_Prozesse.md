@@ -42,6 +42,7 @@ In dieser Phase wird die Software auf Production ausgerollt.
 Dies kann auch durch eine Beta Software gelingen, das Ziel ist nicht nur die Software zu veröffentlichen sondern feedback von den usern zu erhalten oder das Verhalten zu tracken.
 
 ### 7. Wartung
+In der Wartung ist es wichtig das die Software einen effektiven Observability Stack hat, damit Fehler ob Technisch oder Fachlich frühzeitig auffallen und die Entwickler Verbesserungen liefern können. Kontinuierliche Wartung und Unterstützung sind notwendig!
 # Quellen
 
 | Quelle | Abgerufen am | 
