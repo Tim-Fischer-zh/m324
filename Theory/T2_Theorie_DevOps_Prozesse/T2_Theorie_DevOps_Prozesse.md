@@ -25,6 +25,9 @@ Bei der Analysephase sammelt und analysiert das Team Informationen zu dem Projek
 Die Analyse umfasst die  Benutzeranforderungen, die Durchführung von Marktforschungen und Machbarkeitstests, die Bewertung von Prototypen und die Zuweisung von Ressourcen. Die Entwickler können nach S von CAlMS (Sharing) Wissen austauschen.
 
 Am Ende von dieser Phase soll der PO und das Team den Umfang des Projektes verstehen.
+
+### 3. Design
+
 # Quellen
 
 | Quelle | Abgerufen am | 
