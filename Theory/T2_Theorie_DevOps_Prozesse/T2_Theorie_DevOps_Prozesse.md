@@ -27,7 +27,7 @@ Die Analyse umfasst die  Benutzeranforderungen, die Durchführung von Marktforsc
 Am Ende von dieser Phase soll der PO und das Team den Umfang des Projektes verstehen.
 
 ### 3. Design
-
+Die Entwurfsphase definiert die Architektur des Projekts, dazu gehören Mockups und auch ERM Designs. Die Entwickler überprüfen die Anforderungen, um herauszufinden, wie das Projekt am besten umgesetzt werden kann. In der Designphase werden oft frühe Prototypen für die Stakeholdern erstellt um früh Feedback einzuholen.
 # Quellen
 
 | Quelle | Abgerufen am | 
