@@ -73,6 +73,27 @@ Es werden kleine, häufige Commits in ein gemeinsames Repository gepusht. Unit T
 Der Code wird automatisch kompiliert, die Abhängigkeiten werden aufgelöst und alles wird in ein bereitstellbares Artefakt verpackt, z.B. ein Docker Image oder eine Binärdatei.
 Im Build laufen schon erste automatisierte Tests. Schlägt der Build fehl, bleibt er in dieser Phase, sonst geht er weiter.
 
+### 4. Test
+In der Testphase wird geprüft, ob die Änderung unter realen Bedingungen funktioniert, auf Funktion, Security und Performance. Die Tests sind in die CI/CD Pipeline integriert, damit die Entwickler automatisch Feedback erhalten.
+Ziel ist es, Fehler möglichst früh zu finden  und sicherzustellen, dass neue Änderungen bestehende Funktionen nicht kaputt machen.
+
+### 5. Release
+Das Release ist das Gate zwischen getestetem Build und Production. Hier wird entschieden, ob die Version bereit ist und wann sie ausgerollt wird.
+Es gibt finale Qualitäts-, Security- und Compliance-Checks anhand von Akzeptanzkriterien (DOD), die Artefakte bekommen eine Version und man schreibt Changelogs. Für mögliche Risiken plant man schon vorher einen Rollback.
+
+### 6. Deployment
+Der getestete Code wird automatisch auf Staging oder Production ausgerollt. Mit IaC (Infrastructure as Code) und Konfigurationsmanagement wird die Infrastruktur wiederholbar aufgesetzt, Container laufen z.B. auf Kubernetes.
+Bekannte Strategien sind:
+- Blue-Green Deployment: Zwei Production Umgebungen, Blau ist live, Grün bekommt die neue Version. Nach der Validierung wird Grün live, Blau bleibt für einen Rollback bereit.
+- Canary Deployment: Die neue Version geht zuerst an eine kleine Usergruppe und wird schrittweise für alle freigegeben, wenn keine Fehler auffallen.
+
+### 7. Betrieb
+Im Betrieb soll das System stabil, performant, sicher und verfügbar bleiben. Dazu gehören Skalierung und Kapazitätsplanung, Probleme beheben (Fix oder Rollback), Security Patches einspielen und Zugriffskontrollen durchsetzen.
+Der Betrieb ist nicht das Ende, die Erkenntnisse fliessen wieder zurück in die früheren Phasen.
+
+### 8. Monitoring
+Beim Monitoring wird die Software in Production laufend überwacht, mit Observability Daten wie Metriken, Logs und Traces. Mit Schwellenwerten und Alarmen fallen Anomalien früh auf, z.B. hohe API Latenzen oder verdächtige Zugriffe.
+Gefundene Fehler oder Usability Probleme landen im Issue Tracker bzw. Backlog und damit wieder in der Planung, so schliesst sich der Kreis.
 
 
 
