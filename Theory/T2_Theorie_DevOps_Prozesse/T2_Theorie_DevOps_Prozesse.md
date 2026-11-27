@@ -17,7 +17,7 @@ SDLC unterteilt in 7 iterative wiederholbare Phasen:
 In der Projektplanungsphase werden die Ziele und der Umfang des Projekts festgelegt.
 Es beginnt mit einer Ideensammlung, die nicht nur limitiert zu den Entwickler ist, sondern auch andere Stakeholder können inputs geben.
 In der Planung möchte man Ziele und Aspekte die nicht gebraucht werden, festlegen.
-Man schreibt ein SRS Dokument, es beschreibt die Funktionen, Ressourcen, was nicht benötigt wird, die Risiken und den Projektzeitplan.
+Man schreibt ein SRS (Software Requirements Specification) Dokument, es beschreibt die Funktionen, Ressourcen, was nicht benötigt wird, die Risiken und den Projektzeitplan.
 
 ### 2. Analyse
 Bei der Analysephase sammelt und analysiert das Team Informationen zu dem Projekt.
@@ -28,6 +28,20 @@ Am Ende von dieser Phase soll der PO und das Team den Umfang des Projektes verst
 
 ### 3. Design
 Die Entwurfsphase definiert die Architektur des Projekts, dazu gehören Mockups und auch ERM Designs. Die Entwickler überprüfen die Anforderungen, um herauszufinden, wie das Projekt am besten umgesetzt werden kann. In der Designphase werden oft frühe Prototypen für die Stakeholdern erstellt um früh Feedback einzuholen.
+
+### 4. Codierung
+Hier beginnt das Team mit dem Schreiben des Codes, basierend auf den Dokumenten die man in den vorherigen Phasen erstellt hat, z.B. SRS.
+In dieser Phase macht man auch den Aufbau zusätzlicher Systeme oder APIs. Hier werden auch Tests geschrieben und aktiv ausgeführt. 
+
+### 5. Testen
+Die Testphase beginnt, nachdem das Entwicklungsteam eine funktionsfähige Software erstellt hat. In dieser Phase sucht das Team nach Defects dann werden diese  Fehler zu beseitigt und das Endprodukt zu verbessert.
+Für die Qualitätssicherung können Komponententests, Integration Testing, Manual Tests, Abnahmetests und andere Arten von Tests durchgeführt werden, um sicherzustellen, dass alle Teile der Software wie vorgegeben funktionieren.
+
+### 6. Bereitstellung
+In dieser Phase wird die Software auf Production ausgerollt.
+Dies kann auch durch eine Beta Software gelingen, das Ziel ist nicht nur die Software zu veröffentlichen sondern feedback von den usern zu erhalten oder das Verhalten zu tracken.
+
+### 7. Wartung
 # Quellen
 
 | Quelle | Abgerufen am | 
