@@ -49,6 +49,25 @@ In der Wartung ist es wichtig das die Software einen effektiven Observability St
 ## DevOps Life Cycle
 ![DevOps](DevOps_lifecycle.png)
 > Abbildung [IBM](https://www.ibm.com/think/topics/devops-lifecycle)
+
+DevOps Life Cycle ist ein kontinuierlicher Kreislauf (Endlosschleife) mit 8 Phasen. Links sind die Entwicklungsphasen, rechts die Betriebsphasen:
+- Planung
+- Code
+- Build
+- Test
+- Release
+- Deployment
+- Betrieb
+- Monitoring
+
+### 1. Planung
+In der Planungsphase werden Geschäftsanforderungen und Feedback von den Usern in priorisierte Arbeitspakete übersetzt. Vision, Umfang und Roadmap werden geklärt.
+Das Product Backlog wird priorisiert (neue Features, Fixes, technische Schulden) und die Arbeit wird in Epics, User Stories und Tasks aufgeteilt und geschätzt.
+Zusätzlich definiert man KPIs, SLIs (Service Level Indicators) und SLOs (Service Level Objectives).
+
+
+
+
 # Quellen
 
 | Quelle | Abgerufen am | 
