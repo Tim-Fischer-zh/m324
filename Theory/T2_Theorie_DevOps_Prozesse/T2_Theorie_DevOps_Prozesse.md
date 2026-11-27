@@ -69,6 +69,10 @@ Zusätzlich definiert man KPIs, SLIs (Service Level Indicators) und SLOs (Servic
 Die Entwickler setzen die geplanten Anforderungen in Code um, nicht nur Features und Fixes sondern auch nicht funktionale Anforderungen wie Security.
 Es werden kleine, häufige Commits in ein gemeinsames Repository gepusht. Unit Tests werden direkt mitgeschrieben, damit die CI nach jedem Commit validieren kann.
 
+### 3. Build
+Der Code wird automatisch kompiliert, die Abhängigkeiten werden aufgelöst und alles wird in ein bereitstellbares Artefakt verpackt, z.B. ein Docker Image oder eine Binärdatei.
+Im Build laufen schon erste automatisierte Tests. Schlägt der Build fehl, bleibt er in dieser Phase, sonst geht er weiter.
+
 
 
 
