@@ -121,4 +121,12 @@ Nach 18 Monaten stieg die Deployment-Frequenz von halbjährlichen Releases auf w
 
 ## 4. Bewertung der Transformation
 
+**Kürzere Release-Zyklen**: Die Einführung von wöchentlichen Releases im Vergleich zu den vorher halbjählrichen Releases zeigt eine signifikante Verbesserung in der Softwarebereitstellung. Dies ermöglicht eine schnellere Reaktion auf Kundenfeedback und Marktanforderungen.
+first way & lean
+
+**Teambuilding und Workshops**: Die Zusammenarbeit zwischen uden Teams wurde durch gezielte Workshops und Teambuilding-Maßnahmen gestärkt. Die Einführung von Kanban-Boards hilft, die Arbeit sichtbar zu machen und Engpässe zu identifizieren.
+
 ## 5. Transfer
+
+In unserem Betrieb haben wir eine interne Zeiterfassung (Extranet), dieses basiert auf drei verschiedenen Repositories (Core, Account, Notification). Diese Repositories werden vom gleichen Team betreut. Da viele Tasks gleichzeitig in den verschiedenen Repositories bearbeitet werden, ist es schwierig, die Arbeit zu koordinieren und den Überblick zu behalten. Dazu kommen noch die teilweisen Abhängigkeiten zwischen den Tasks. 
+Dies führt immer wieder zu Verzögerungen (Bottleneck), da die verschiedenen Tasks abhängig  .
