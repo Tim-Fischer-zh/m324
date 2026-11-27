@@ -65,6 +65,11 @@ In der Planungsphase werden Geschäftsanforderungen und Feedback von den Usern i
 Das Product Backlog wird priorisiert (neue Features, Fixes, technische Schulden) und die Arbeit wird in Epics, User Stories und Tasks aufgeteilt und geschätzt.
 Zusätzlich definiert man KPIs, SLIs (Service Level Indicators) und SLOs (Service Level Objectives).
 
+### 2. Code
+Die Entwickler setzen die geplanten Anforderungen in Code um, nicht nur Features und Fixes sondern auch nicht funktionale Anforderungen wie Security.
+Es werden kleine, häufige Commits in ein gemeinsames Repository gepusht. Unit Tests werden direkt mitgeschrieben, damit die CI nach jedem Commit validieren kann.
+
+
 
 
 
