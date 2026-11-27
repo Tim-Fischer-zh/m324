@@ -84,12 +84,30 @@ Wichtige Erkenntnisse:
 - **Fehlerkultur braucht Rückhalt** Wer für Fehler bestraft wird, verheimlicht sie, und dann funktionieren Feedback und Lernen nicht. Dazu gehören Blameless Postmortems und Unterstützung vom Management.
 - **Verbesserung braucht eingelplante Zeit** Sonst verdrängt das Tagesgeschäft sie, zum Beispiel wenn technische Schulden nie abgebaut werden.
 
+# Fallstudie: Die DevOps-Transformation von TechnNova Solutions
+TechNova Solutions, ein mittelständisches Softwareunternehmen mit 250 Mitarbeitenden, spezialisiert auf die Entwicklung von Kundenbeziehungsmanagement-Systemen, stand vor erheblichen Herausforderungen. Zunehmende Marktkonkurrenz und sich schnell ändernde Kundenanforderungen führten zu Problemen.
+
+Die Entwicklungszyklen waren lang. Neue Features kamen oft erst nach sechs Monaten oder später auf den Markt. Kundenrückmeldungen konnten nicht schnell genug umgesetzt werden. Die Qualität der Software litt unter der Trennung zwischen Entwicklungs- und Betriebsteams.
+
+Die Unternehmenskultur war von Silos geprägt. Entwicklung, Test und Betrieb arbeiteten weitgehend isoliert voneinander. Fehler führten häufig zu Schuldzuweisungen. Viele Prozesse, von Tests bis Deployments, wurden manuell durchgeführt und waren fehleranfällig.
+
+Die Geschäftsleitung entschied sich für eine DevOps-Transformation. Es wurden Workshops und Teambuilding-Aktivitäten durchgeführt, eine CI/CD-Pipeline eingeführt, Kanban-Boards eingesetzt, Metriken wie Deployment-Frequenz, Lead Time und MTTR erhoben und der Wissensaustausch über Wiki, interne Lernformate und Erfahrungsberichte gefördert.
+
+Nach 18 Monaten stieg die Deployment-Frequenz von halbjährlichen Releases auf wöchentliche Releases. Die Kundenzufriedenheit verbesserte sich, Feedback konnte schneller umgesetzt werden und die Zusammenarbeit zwischen Entwicklung und Betrieb wurde stabiler.
+
 # Aufgaben
 
 ## 1. Verständnis CALMS
+- Culture: Geschäftsleitung entschied sich für Workshops und Teambuilding-Aktivitäten.
+- Automation: Einführung einer CI/CD-Piepliine,
+- Lean: In der Fallstudie wurden keine Hinweise auf Lean-Praktiken gefunden.
+- Measurement: Deployment-Frequenz, Lead Time und MTTR erhoben.
+- Sharing: Wissensaustausch via Wiki, interne Lernforamte und ERfahrungsberichte
 
 ## 2. Verständnins The Three Ways
-
+- **Systems Thinking:** Einführung von Kanban-Boards
+- **Amplify Feedback Loops:**  Feedback konnte schneller umgesetzt werden, Kundenzufriedenheit verbesserte sich.
+- **Continual Learning and Experimentation:** Wissensaustausch via Wiki, interne Lernformate und Erfahrungsberichte.
 ## 3. Vergleich
 
 |
