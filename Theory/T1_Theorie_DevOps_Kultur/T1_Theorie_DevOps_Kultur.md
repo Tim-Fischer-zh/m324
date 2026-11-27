@@ -127,18 +127,18 @@ Nach 18 Monaten stieg die Deployment-Frequenz von halbjährlichen Releases auf w
 ## 5. Transfer
 
 In unserem Betrieb haben wir eine Web-Applikation (Extranet) zur Erfassung von Arbeitszeiten, Noten etc. Diese basiert auf drei Services **Core**, **Account** und **Notification**. Diese sind auf fünf Haupt-Repositories verteilt(`core/app`, `core/frontend`, `account/backend`, `account/frontend`, `notification/app`, `notification/frontend`) die alle vom gleichen Team betreut werden. Da vor allem im Core-Service viele Tasks gleichzeitig in verschiedenen Feature-Branches bearbeitet werden, ist es schwierig, die Arbeit zu koordinieren und den Überblick zu behalten.
-Dazu kommen Abhängigkeiten zwischen den Repositories - insbesondere zwischen Backend und Frontend von Core, da die API-Clients erst nach einem Merge in den Backend-`master` erzeugt werden können und Frotnend-Tasks so lange auf fertige Backend-Branches warten müssen. Nach dem Merge in `master`(automatisches Deployment auf die Testumgebung) folgt der Weg über `staging` nach `production`, wobei in den Backends auf Staging und Production keine automatisierten Tests mehr laufen.
+Dazu kommen Abhängigkeiten zwischen den Repositories - insbesondere zwischen Backend und Frontend von Core, da die API-Clients erst nach einem Merge in den Backend-`master` erzeugt werden können und Frotend-Tasks so lange auf fertige Backend-Branches warten müssen. Nach dem Merge in `master`(automatisches Deployment auf die Testumgebung) folgt der Weg über `staging` nach `production`, wobei in den Backends auf Staging und Production keine automatisierten Tests mehr laufen.
 
 ### CALMS-Elemente: 
 - **Lean:**
   Vor allem im Core-Service (`core/app` und `core/frontend`) wird mit vielen offenen Feature-Branches parallel gearbeitet, was zu Wartezeiten und Unterbrüchen führt. Weniger gleichzeitige Tasks, kleinere Arbeitspakete sowie das Aufräumen alter Branches würde diese Probleme reduzieren.
 
 - **Automation:**
-  Jedes Repository testet nur sich selbst, während repository-übergreifende Tests, Release-Feature-Flags für unfertige Funktionen sowie automatisierte Backend-Tests auf `staging` und `production` fehlen. durhc solche Teswts und Release-Falgs liessen sich kleine Teilschgritte fürher uind ohne Risiko für Kunden in `master` integrieren.
+  Jedes Repository testet nur sich selbst, während repository-übergreifende Tests, Release-Feature-Flags für unfertige Funktionen sowie automatisierte Backend-Tests auf `staging` und `production` fehlen. durch solche Tests und Release-Flags liessen sich kleine Teilschritte früher und ohne Risiko für Kunden in `master` integrieren.
 
 ### Three-Ways-Bezug:
 - **Systems Thinking:**
   Der Workflow bis nach Production (`master` →  Testumgebung → `staging` → `production`) staut sich, weil Frontend-Tasks warten müssen, bis der entsprechende Backend-Branch in `master` gemerged und der neue API-Client erzeugt wurde. Eine klare Integrationsreihenfolge und häufigere kleine Merges bringen wieder Tempo in den Ablauf.
 
 - **Amplify Feedback Loops:**
-  Da Feature-Branches lange getrennt bleiben, nur isoliert getestet werden und auf `staging` sowie `production` in den Backends keine automatisierten Tests laufen, fallen Integrationsfehler zwischen Backend und Frontend erst sehr sp$t auf. Durch das frphere Zusammenführen kleiner Schritte und repository-übergreifende Tests erhält das Team viel schnelleres Feedback.
+  Da Feature-Branches lange getrennt bleiben, nur isoliert getestet werden und auf `staging` sowie `production` in den Backends keine automatisierten Tests laufen, fallen Integrationsfehler zwischen Backend und Frontend erst sehr spät auf. Durch das frühere Zusammenführen kleiner Schritte und repository-übergreifende Tests erhält das Team viel schnelleres Feedback.
