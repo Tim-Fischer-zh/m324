@@ -95,7 +95,56 @@ Der Betrieb ist nicht das Ende, die Erkenntnisse fliessen wieder zurück in die 
 Beim Monitoring wird die Software in Production laufend überwacht, mit Observability Daten wie Metriken, Logs und Traces. Mit Schwellenwerten und Alarmen fallen Anomalien früh auf, z.B. hohe API Latenzen oder verdächtige Zugriffe.
 Gefundene Fehler oder Usability Probleme landen im Issue Tracker bzw. Backlog und damit wieder in der Planung, so schliesst sich der Kreis.
 
+## Aufgaben
+### Was ist SDLC (Software Development Life Cycle), und wie gliedert sich dieser Prozess?
+- Welche Schritte umfasst der SDLC, und wie tragen diese zur Entwicklung und Bereitstellung von Software bei?
+    - SDLC ist eine strukturierte und iterative Methodik, um qualitativ hochwertige und kosteneffiziente Software zu erstellen, auszuliefern und zu warten. Er besteht aus 7 Phasen: Planung, Analyse, Design, Codierung, Testen, Bereitstellung und Wartung (siehe oben).
+    - Jede Phase hat eigene Ziele und Ergebnisse (z.B. das SRS in der Planung oder das SDD im Design), die als Grundlage für die nächste Phase dienen. So entsteht eine Roadmap, welche die Anforderungen der Stakeholder und die Erwartungen der Kunden abdeckt.
+    - Dadurch werden Projekte eher in Zeit und Budget fertig, Risiken fallen früh auf, Kosten und Ressourcen können vor dem Start geschätzt werden und durch die Dokumentation ist der Stand für alle Stakeholder transparent.
+- Wie wird der SDLC typischerweise in einem Projekt angewendet und gesteuert?
+    - Je nach Projekt wählt man ein Vorgehensmodell: Wasserfall (Phasen strikt nacheinander), V-Modell (zu jeder Entwicklungsphase gehört eine Testphase), Agile (Sprints mit kleinen Inkrementen), Lean, Iterativ, Spiral, Big Bang oder RAD. Entscheidend ist, wie klar die Anforderungen sind, wie komplex das Projekt ist und wie erfahren das Team ist.
+    - Gesteuert wird über Dokumente (SRS, SDD, Projektplan), Kosten- und Zeitschätzungen, Risikomanagement, Scope Management (gegen Scope Creep) und das Messen vom Fortschritt.
+    - Rollen: Der Projektmanager teilt die Arbeit in Tasks auf und koordiniert, die Entwickler prüfen Anforderungen und Abhängigkeiten und das QA Team testet. In Scrum übernehmen PO und Scrum Master die Steuerung, in Kanban hilft ein Kanban Board.
 
+### Was ist der DevOps Lifecycle, und wie ist er strukturiert?
+- Wie ist der DevOps Lifecycle definiert, und welche Kernphasen beinhaltet er?
+    - Der DevOps Lifecycle ist ein kontinuierlicher, iterativer Prozess für die Entwicklung und Bereitstellung von Software, bei dem Entwicklung (Dev) und Betrieb (Ops) als ein Team zusammenarbeiten. Die Software läuft von der Idee über Production und Feedback wieder zurück zur Idee.
+    - Er wird als Endlosschleife dargestellt mit 8 Phasen: Planung, Code, Build und Test auf der Dev Seite, Release, Deployment, Betrieb und Monitoring auf der Ops Seite (siehe oben).
+    - Die Phasen sind stark automatisiert (CI/CD Pipeline) und jeder Durchlauf soll schneller, sicherer und automatisierter sein als der vorherige.
+- Welche Ziele verfolgt der DevOps Lifecycle im Vergleich zu traditionellen Entwicklungsansätzen?
+    - Beim Wasserfall arbeiten die Teams in Silos und Änderungen sind teuer und langsam. Agile ist flexibler, konzentriert sich aber nur auf die Entwicklung und lässt den Betrieb aussen vor.
+    - DevOps will Dev und Ops zusammenbringen und durch Automatisierung (CI/CD, IaC, Monitoring) schneller und häufiger releasen.
+    - Ziele sind bessere Softwarequalität durch kontinuierliches Testen, eine kürzere Zeit von der Integration bis zum Deployment (von Wochen auf Minuten), weniger Risiko und Ausfallzeit durch kleine Updates (tiefere MTTR), mehr Transparenz durch Dashboards und Feedback und mehr Produktivität, weil manuelle Schritte automatisiert werden.
+
+### Welche Unterschiede gibt es zwischen dem SDLC und dem DevOps Lifecycle?
+- Wie unterscheiden sich die Ansätze, Prozesse und Ziele dieser beiden Modelle?
+
+| Aspekt | SDLC | DevOps Lifecycle |
+|----|----|----|
+| Ansatz | Rahmen mit Phasen, je nach Modell nacheinander oder iterativ | Kein einzelnes Modell, sondern Kultur, Praktiken und Tools |
+| Ablauf | Phasen mit Ergebnissen und Dokumenten als Übergabe | Endlosschleife, alle Phasen laufen dauerhaft |
+| Teams | Entwicklung, QA und Betrieb oft getrennt | Dev und Ops teilen die Verantwortung |
+| Testen | Oft eine eigene Phase nach der Codierung | Automatisiert in der Pipeline bei jedem Commit |
+| Wartung | Eigene Phase am Ende | Laufende Aktivität durch Betrieb und Monitoring |
+| Releases | Wenige, grosse Releases | Kleine, häufige Releases |
+| Ziel | Standardisiertes, planbares Vorgehen (Zeit, Budget, Dokumentation) | Schnelle, zuverlässige Releases mit Automatisierung und Feedback |
+
+- Welche Auswirkungen haben diese Unterschiede auf die Entwicklung, Bereitstellung und den Betrieb von Software?
+    - Entwicklung: Bei DevOps arbeitet man mit kleinen Änderungen und häufigen Commits, die CI gibt nach jedem Commit Feedback. Fehler fallen früher auf und sind günstiger zu beheben. Im klassischen SDLC (z.B. Wasserfall) werden Fehler oft erst in der Testphase entdeckt.
+    - Bereitstellung: Bei DevOps ist das Deployment automatisiert (CD, IaC) und kann mehrmals am Tag passieren, mit Strategien wie Blue-Green oder Canary. Im SDLC ist die Bereitstellung eher ein grösseres, geplantes Event (z.B. mit einer Beta vor dem GA Release) mit mehr Risiko.
+    - Betrieb: Bei DevOps ist der Betrieb von Anfang an Teil vom Prozess, durch Monitoring und Observability fallen Probleme früh auf und kleine Updates senken die MTTR. Im SDLC übernimmt nach dem Rollout oft ein separates Team die Wartung, und Feedback kommt erst spät zurück in die Entwicklung.
+
+### Was ist ein MVP (Minimum Viable Product), und welche Bedeutung hat es im DevOps Lifecycle?
+- Wie wird ein MVP definiert, und welche Kernmerkmale zeichnen es aus?
+    - Ein MVP ist die erste minimal funktionsfähige Version eines Produkts. Es hat nur die nötigsten Kernfunktionen, bietet aber schon einen echten Nutzen, sodass die User es wirklich verwenden können. Der Begriff kommt aus dem Lean Startup, geprägt 2001 von Frank Robinson und bekannt gemacht durch Steve Blank und Eric Ries.
+    - Kernmerkmale: schnell und einfach erstellt, Fokus auf das Wesentliche (z.B. mit User Story Mapping), früh für Early Adopters verfügbar und es dient zur Validierung, ob das Produkt überhaupt gebraucht wird. Bei einem Onlineservice kann das MVP z.B. auch nur eine Landingpage sein.
+- Welche Rolle spielt das MVP in den verschiedenen Phasen des DevOps Lifecycles, insbesondere im Hinblick auf schnelles Feedback und iterative Verbesserung?
+    - Das MVP ist der erste Durchlauf durch den DevOps Kreislauf, danach wird es mit jedem Durchlauf erweitert.
+    - Planung: Man plant nur die Kernfunktionen als kleinen Scope im Backlog, alles andere kommt später.
+    - Code, Build, Test: Weil das MVP klein ist, kann die CI/CD Pipeline von Anfang an mitgebaut werden und jede Änderung wird automatisch gebaut und getestet.
+    - Release, Deployment: Das MVP kann schnell ausgerollt werden, z.B. als Canary nur an Early Adopters. Dadurch ist die Time-to-Market kurz.
+    - Betrieb, Monitoring: Mit Monitoring und User Feedback sieht man, wie das MVP genutzt wird und wo es Probleme gibt.
+    - Das Feedback fliesst zurück in die Planung und das MVP wird iterativ verbessert. So entwickelt man nicht an den Anforderungen der User vorbei und investiert nur in Features, die wirklich gebraucht werden.
 
 
 # Quellen
@@ -105,4 +154,6 @@ Gefundene Fehler oder Usability Probleme landen im Issue Tracker bzw. Backlog un
 | https://www.ibm.com/think/topics/sdlc | 27.11.2026 |
 | https://medium.com/@jilvanpinheiro/software-development-life-cycle-sdlc-phases-40d46afbe384 | 27.11.2026 |
 | https://www.ibm.com/think/topics/devops-lifecycle | 27.11.2026 |
+| https://de.wikipedia.org/wiki/Minimum_Viable_Product | 27.11.2026 |
+| https://www.atlassian.com/agile/product-management/minimum-viable-product | 27.11.2026 |
 
