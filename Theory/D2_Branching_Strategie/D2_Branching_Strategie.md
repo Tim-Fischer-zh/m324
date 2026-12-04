@@ -4,7 +4,7 @@
 
 > Tim Fischer 4.12.2026
 
-![Branching](D2.png)
+![Branching](D2.jpg)
 
 ## Namensgebung
 | Typ | Namensgebung | Beispiel |
