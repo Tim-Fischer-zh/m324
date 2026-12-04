@@ -1,4 +1,9 @@
 # D2_Branching_Strategie
+## Geschrieben von 
+> Tim Kral 
+
+> Tim Fischer
+
 ## Namensgebung
 | Typ | Namensgebung | Beispiel |
 |---|---|---|
@@ -7,8 +12,24 @@
 | **Theorie** | `theory/<id>-<name>` | `theory/t1-devops-culture` |
 | **Dokumentation** | `docs/<id>-<name>` | `docs/d1-documentation` |
 
-Protected Main branch.
+
+
+## Main Branch 
+- Protected Main Branch.
+- Wird nur von PR Staging zu Main updated.
+
+## Staging Branch
+- Alle Feature Branches landen zuerst in staging Branch.
+
+## Feature Branches
+- Immer basierend auf Staging 
+
+## Pull Requests
+- Target wird vor jedem PR in den Source Branch gemerged, damit merge Konflikte auf dem Source Branch gelöst werden können.
+
 ## Workflow
 Automatisierte Linter und tests auf jeden branch push.
 Staging branch, von Staging zu Main. Staging mutable.
 Vor jedem Feature branch PR, wird der Main branch in den Feature branch gemerged damit der aktuelle Main und es keine Merge Konflikte gibt.
+
+## Changelog
