@@ -1,6 +1,10 @@
+# T1: Theorie DevOps-Kultur
+### Zusammengeführt von:
+> Ronny Bruhin 27.11.2026
+
 - [CALMS Modell](#calms-modell)
 - [The Three Ways](#the-three-ways)
-
+- 
 # CALMS Modell
 
 ## (C)ulture
@@ -98,16 +102,17 @@ Nach 18 Monaten stieg die Deployment-Frequenz von halbjährlichen Releases auf w
 ## 1. Verständnis CALMS
 
 - **Culture:** Geschäftsleitung entschied sich für Workshops und Teambuilding-Aktivitäten.
-- **Automation:** Einführung einer CI/CD-Pipeline,
-- **Lean:** In der Fallstudie wurden keine Hinweise auf Lean-Praktiken gefunden.
+- **Automation:** Bei TechNova wurden Tests & Deployments manuell durchfeführt und waren fehleranfällig. Mit der CI/CD-Pipeline laufen diese Schritte automatisch und bei jeder Änderung gleich ab. Dadurch sinkt ide Fehlerquote und häufigere Releases werden erst möglich.
+- **Lean:** Learn wird in der Fallstudie nicht explizit erwähnt, ist aber durhcaus vorhanden. Die Kanban-Boards stammen aus dem Lean-Ansatz und machen Arbeit und Engpässe sichtbar. Durch die Automatisierung fallen manuelle, Schritte weg, also Waste.
+Der Wechsel von halbjährlichen zu wöchentlichen Releases Releases entspricht dem Lean-Prinzip kleienr Arbeitspakete.
 - **Measurement:** Deployment-Frequenz, Lead Time und MTTR erhoben.
 - **Sharing:** Wissensaustausch via Wiki, interne Lernformate und Erfahrungsberichte
 
 ## 2. Verständnis der Three Ways
 
-- **Systems Thinking:** Einführung von Kanban-Boards
-- **Amplify Feedback Loops:** Feedback konnte schneller umgesetzt werden, Kundenzufriedenheit verbesserte sich.
-- **Continual Learning and Experimentation:** Wissensaustausch via Wiki, interne Lernformate und Erfahrungsberichte.
+- **Systems Thinking:** Einführung von Kanban-Boards, sie machen den ganzen Arbeitsablauf sichtbar und lässt uns Engpässe erkennen.
+- **Amplify Feedback Loops:** Früher kamen Fehler und Kudnenwünsche erst nach Monaten zurück zum Dev-Team, weil nur halbjährlich released wurde. Die automatisierten Tests in der CI/CD-Pipeline melden Fehler jetzt direkt nach dem COmmit und mit der MTTR wird gemessen, wie schnell Probleme im Betrieb behoben werden. Die höhere Kundenzufriedenheit ist das **Ergebnis** dieser schnelleren Rückkopplung. 
+- **Continual Learning and Experimentation:** Wissensaustausch via Wiki, interne Lernformate und Erfahrungsberichte. Vorher führten Fehler zu Schuldzuweisungen, durch die Erfahrungsberichte wird jetzt offen darüber gesprochen.
 
 ## 3. Vergleich
 
@@ -120,11 +125,16 @@ Nach 18 Monaten stieg die Deployment-Frequenz von halbjährlichen Releases auf w
 
 ## 4. Bewertung der Transformation
 
-**Kürzere Release-Zyklen**: Die Einführung von wöchentlichen Releases im Vergleich zu den vorher halbjährlichen Releases zeigt eine signifikante Verbesserung in der Softwarebereitstellung. Dies ermöglicht eine schnellere Reaktion auf Kundenfeedback und Marktanforderungen.
+### Kürzere Release-Zyklen**:
+1. Massnahme: Die Einführung von wöchentlichen Releases im Vergleich zu den vorher halbjährlichen Releases zeigt eine signifikante Verbesserung in der Softwarebereitstellung. Dies ermöglicht eine schnellere Reaktion auf Kundenfeedback und Marktanforderungen.
+2. CALMS-Bezug: **Automation** - Durch die Automatisierung des Release-Prozesses wird die Zeit zwischen der Entwicklung und der Bereitstellung erheblich reduziert.
+3. Three-Ways-Bezug: **Amplify Feedback Loops** - Kürzere Release-Zyklen ermöglichen es, schneller Feedback zu erhalten und auf Änderungen zu reagieren.
+4. Warum grösster Nutzen: Kürzere Release-Zyklen haben den grössten Nutzen, da sie die Reaktionsfähigkeit des Unternehmens auf Kundenbedürfnisse erheblich verbessern. Kürzere Release-Intervale führen auch zu schnellerem Feedback und ermöglichen eine kontinuierliche Verbesserung der Software.
 
 **Teambuilding und Workshops**: Die Zusammenarbeit zwischen den Teams wurde durch gezielte Workshops und Teambuilding-Massnahmen gestärkt. Die Einführung von Kanban-Boards hilft, die Arbeit sichtbar zu machen und Engpässe zu identifizieren.
 
 ## 5. Transfer
+
 
 In unserem Betrieb haben wir eine Web-Applikation (Extranet) zur Erfassung von Arbeitszeiten, Noten etc. Diese basiert auf drei Services **Core**, **Account** und **Notification**. Diese sind auf fünf Haupt-Repositories verteilt(`core/app`, `core/frontend`, `account/backend`, `account/frontend`, `notification/app`, `notification/frontend`) die alle vom gleichen Team betreut werden. Da vor allem im Core-Service viele Tasks gleichzeitig in verschiedenen Feature-Branches bearbeitet werden, ist es schwierig, die Arbeit zu koordinieren und den Überblick zu behalten.
 Dazu kommen Abhängigkeiten zwischen den Repositories - insbesondere zwischen Backend und Frontend von Core, da die API-Clients erst nach einem Merge in den Backend-`master` erzeugt werden können und Frotend-Tasks so lange auf fertige Backend-Branches warten müssen. Nach dem Merge in `master`(automatisches Deployment auf die Testumgebung) folgt der Weg über `staging` nach `production`, wobei in den Backends auf Staging und Production keine automatisierten Tests mehr laufen.
