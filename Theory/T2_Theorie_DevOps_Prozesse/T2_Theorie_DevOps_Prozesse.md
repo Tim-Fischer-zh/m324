@@ -1,4 +1,8 @@
+
+
 # DevOps Prozesse 
+### Geschrieben von:
+> Tim Fischer 27.11.2026
 ## SDLC (Software Developement Life Cycle)
 
 ![SDLC](SDLC.png)
@@ -157,3 +161,5 @@ Gefundene Fehler oder Usability Probleme landen im Issue Tracker bzw. Backlog un
 | https://de.wikipedia.org/wiki/Minimum_Viable_Product | 27.11.2026 |
 | https://www.atlassian.com/agile/product-management/minimum-viable-product | 27.11.2026 |
 
+# KI Nachweis
+[KI Nachweis](../../Documentation/Fischer/KI_Nachweis/27.11.2026.md)

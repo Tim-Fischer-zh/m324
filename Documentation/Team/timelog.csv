@@ -1,21 +1,21 @@
 Person;Datum;Modultag;Issue;Task;Dauer;Bemerkung
 Batuhan Seker;2026-11-13;Tag 1;-;-;20min;Lernjournal Eintrag und Zeitlog erstellt
 Batuhan Seker;2026-11-13;Tag 1;-;-;60min;Theorie DevOps Kultur erarbeitet und zusammengefasst
-Tim Fischer;13.11.2026;Tag 1;#1;P1;1h;init von dem Repo gemacht. Teammitglieder eingeladen. Teams/Github Probleme
-Tim Fischer;13.11.2026;Tag 1;#2;T1;1h;Theorie gelesen und Journal geführt
-Tim Fischer;13.11.2026;Tag 1;-;-;0.5h;Git Kanban board und issues geführt
-Tim Fischer;13.11.2026;Tag 1;-;-;0.5h;CALMS 
-Tim Fischer;13.11.2026;Tag 1;-;-;0.5h;Teambesprechung 
-Tim Fischer;26.11.2026;Tag 1;-;-;0.5h;Journal und the three ways 
+Tim Fischer;2026-11-13;Tag 1;#1;P1;1h;init von dem Repo gemacht. Teammitglieder eingeladen. Teams/Github Probleme
+Tim Fischer;2026-11-13;Tag 1;#2;T1;1h;Theorie gelesen und Journal geführt
+Tim Fischer;2026-11-13;Tag 1;-;-;0.5h;Git Kanban board und issues geführt
+Tim Fischer;2026-11-13;Tag 1;-;-;0.5h;CALMS 
+Tim Fischer;2026-11-13;Tag 1;-;-;0.5h;Teambesprechung 
+Tim Fischer;2026-11-26;Tag 1;-;-;0.5h;Journal und the three ways 
 Ronny Bruhin;2026-11-13;Tag 1;-;-;1h; Einführung Modul
 Ronny Bruhin;2026-11-13;Tag 1;-;-;1h;Theorie DevOps Kultur
 Ronny Bruhin;2026-11-13;Tag 1;-;-;1h;Lernjournal aufgesetzt
 Batuhan Seker;2026-11-27;Tag 2;-;-;20min;Lernjournal Eintrag und Zeitlog erstellt
-Tim Fischer;27.11.2026;Tag 2;#2;T1;1h;Repetition von Calms und the three ways. Teambesprechung
-Tim Fischer;27.11.2026;Tag 2;#3;T2;2h;SDLC: lesen und Dokumentieren 
+Tim Fischer;2026-11-27;Tag 2;#2;T1;1h;Repetition von Calms und the three ways. Teambesprechung
+Tim Fischer;2026-11-27;Tag 2;#3;T2;2h;SDLC: lesen und Dokumentieren 
+Tim Fischer;2026-11-27;Tag 2;#3;T2;1h;DevOps Lifecycle und T2 Aufgaben erledigt 
 Tim Kral;2026-11-27;Tag 2;-;T1;90min;CALMS Prinzipien gelesen und dokumentiert
 Ronny Bruhin;2026-11-27;Tag 2;-;-;1h;Repetition & Team-Meeting
 Ronny Bruhin;2026-11-27;Tag 2;-;-;3h;T1 Theorie DevOps Kultur Aufgaben erledigt
 Ronny Bruhin;2026-12-03;Tag 2;-;-;1h; JournaL Tag 2
-
 
