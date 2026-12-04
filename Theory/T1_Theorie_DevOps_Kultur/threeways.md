@@ -1,4 +1,6 @@
-### The Three Ways:
+# The Three Ways:
+### Geschrieben von:
+> Ronny Bruhin 27.11.2026
 
 - **Systems Thinking:**
   Man optimiert den ganzen Weg von der Idee bis zum Betrieb und nicht einzelne Silos (Abteilungen oder Teams). Mittel dazu sind kleine Batches, WIP-Limits, CI/CD und das Ziel, keine Fehler an die nächste Stufe weiterzugeben.
