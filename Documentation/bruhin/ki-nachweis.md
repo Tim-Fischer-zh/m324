@@ -1,4 +1,13 @@
 # KI-Nachweis
+KI-Tool: Claude Opus 5.5
+Zweck der Nutzung:
+Eigener Startplan ohne KI (mit Commit-Hash):
+Promptauszug oder Kurzfassung:
+Höchste genutzte Hilfestufe:
+Wichtigste KI-Antwort:
+Übernommene Vorschläge:
+Angepasste oder verworfene Vorschläge:
+Validierung durch Tests, Logs, Pipeline, Review oder Quellen:
 
 ## 2026-11-27
 KI-Tool: Claude Opus 5.5
@@ -26,3 +35,4 @@ Angepasste oder verworfene Vorschläge:
 - Vorschläge wurden übernommen, 
 Validierung durch Tests, Logs, Pipeline, Review oder Quellen: Diff im Commit `40045bf8004f31e6cfb83ec197ce2c74c00e7bd5` geprüft
 Eigene Entscheidung / Eigenleistung: Inhalt, Struktur und Argumentation vollständig selbst erstellt; die KI hat nur Fehler gemeldet. Ich habe jede Korrektur selbst geprüft und von Hand eingebaut.
+
