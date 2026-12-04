@@ -1,8 +1,8 @@
 # D2_Branching_Strategie
 ## Geschrieben von 
-> Tim Kral 
+> Tim Kral 4.12.2026
 
-> Tim Fischer
+> Tim Fischer 4.12.2026
 
 ![Branching](D2.png)
 
