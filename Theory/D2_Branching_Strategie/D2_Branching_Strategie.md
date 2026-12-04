@@ -26,7 +26,7 @@
 ## Feature Branches
 - Immer basierend auf Staging 
 
-## Pull Requests
+## Pull Requests
 - Target wird vor jedem PR in den Source Branch gemerged, damit merge Konflikte auf dem Source Branch gelöst werden können.
 
 ## Workflow
