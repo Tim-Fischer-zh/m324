@@ -19,6 +19,7 @@ Siehe [timelog.csv](Documentation/Team/timelog.csv).
  > Gruppen Abgabe
 -  **T1: [T1_Theorie_DevOps_Kultur](Theory/T1_Theorie_DevOps_Kultur/T1_Theorie_DevOps_Kultur.md)**
 -  **T2: [T2_Theorie_DevOps_Prozesse](Theory/T2_Theorie_DevOps_Prozesse/T2_Theorie_DevOps_Prozesse.md)**
+- **T3**: [T3_Theoire_DevOps.Continuous_Integration](./Theory/T3_Theorie_Continuous_Integration/T3_Theorie_Continuous_Integration.md)
 
 ## Themenblöcke
  > Gruppen Abgabe
