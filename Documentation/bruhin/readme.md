@@ -4,8 +4,9 @@
 
 - [Zeitlogging](timelog.csv)
 - [Journal Übersicht](journal/readme.md)
-    - [Journal](journal/2026-11-13.md)
-    - [Journal](journal/2026-11-20.md)
+    - [Journal 1](journal/2026-11-13.md)
+    - [Journal 2](journal/2026-11-27.md)
+    - [Journal 3](journal/2026-12-04.md)
 - []()
 
                                                                                                                                          |
