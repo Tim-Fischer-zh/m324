@@ -5,4 +5,4 @@
 Um 8:40 wurde besprochen das wir gemeinsam T1 nachtragen im /Theory Verzeichnis. Jeder Liest sich erneut durch die Seite als Repetition. Für die weiteren Aufgaben (T2/T3) liest jeder wieder eigentständig und anschliessend machen wir ein brainstroming als Gruppe.   
 
 ## 4.12.2026 (Tim Fischer)
-Um 9:50 wurde der heutige Tag besprochen. Wir haben das Teamfeedback gemeinsam besprochen und entschieden, das Tim Kral das Zeitlogging repariert, das Ronny das T1 ergänzt und Tim Fischer den KI Nachweis noch für T2 erstellt. Batu wird mit T3 anfangen. Um 11:00 werden wir uns nochmals austauschen für das S in CALMS. Bei Fragen tauschen wir uns aktiv aus. 
+Um 9:50 wurde der heutige Tag besprochen. Wir haben das Teamfeedback gemeinsam besprochen und entschieden, das Tim Kral das Zeitlogging repariert, das Ronny das T1 ergänzt und Tim Fischer den KI Nachweis noch für T2 erstellt. Batu wird mit T3 anfangen. Um 11:00 werden wir uns nochmals austauschen für das S in CALMS. Bei Fragen tauschen wir uns aktiv aus. Tim Fischer hat noch das Kanban nachgeführt und D2 ins Backlog aufgenommen, abhängig von der Arbeitskapazität (Pull) wird D2 von jemanden aufgenommen.
