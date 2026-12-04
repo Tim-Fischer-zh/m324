@@ -1,8 +1,10 @@
 # D2_Branching_Strategie
 ## Geschrieben von 
-> Tim Kral 
+> Tim Kral 4.12.2026
 
-> Tim Fischer
+> Tim Fischer 4.12.2026
+
+![Branching](D2.png)
 
 ## Namensgebung
 | Typ | Namensgebung | Beispiel |
@@ -24,7 +26,7 @@
 ## Feature Branches
 - Immer basierend auf Staging 
 
-## Pull Requests
+## Pull Requests
 - Target wird vor jedem PR in den Source Branch gemerged, damit merge Konflikte auf dem Source Branch gelöst werden können.
 
 ## Workflow
