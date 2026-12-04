@@ -34,4 +34,5 @@ Automatisierte Linter und tests auf jeden branch push.
 Staging branch, von Staging zu Main. Staging mutable.
 Vor jedem Feature branch PR, wird der Main branch in den Feature branch gemerged damit der aktuelle Main und es keine Merge Konflikte gibt.
 
-## Changelog
+## Versioning 
+- Für die Versionierung verwenden wir SemVer 2.0.0 und führen aktiv ein Changelog mit KeepAChangelog 1.0.0
