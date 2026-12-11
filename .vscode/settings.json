@@ -1,0 +1,6 @@
+{
+  "rust-analyzer.linkedProjects": [
+    "Code/immobilien/Cargo.toml",
+    "Code/ortschaften/Cargo.toml"
+  ]
+}
