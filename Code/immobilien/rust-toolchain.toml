@@ -1,6 +1,0 @@
-# Gleiche Version wie rust-version in Cargo.toml.
-# rustup installiert diese Version automatisch beim ersten cargo-Befehl im Projekt.
-[toolchain]
-channel = "1.97"
-components = ["clippy", "rustfmt"]
-profile = "minimal"
