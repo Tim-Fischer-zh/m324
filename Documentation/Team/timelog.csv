@@ -1,5 +1,5 @@
 Person;Datum;Modultag;Issue;Task;Dauer;Bemerkung
-Batuhan Seker;2026-11-13;Tag 1;-;-;20min;Lernjournal Eintrag und Zeitlog erstellt
+Batuhan Seker;2026-11-13;Tag 1;-;-;20min;Lernjournal Eintrag und Zeitlog erstellt;
 Batuhan Seker;2026-11-13;Tag 1;-;-;60min;Theorie DevOps Kultur erarbeitet und zusammengefasst
 Tim Fischer;2026-11-13;Tag 1;#1;P1;1h;init von dem Repo gemacht. Teammitglieder eingeladen. Teams/Github Probleme
 Tim Fischer;2026-11-13;Tag 1;#2;T1;1h;Theorie gelesen und Journal geführt
@@ -30,3 +30,4 @@ Team;2026-12-11;Tag 4;#9,#8;P2;1h;Architekturplanung
 Team;2026-12-11;Tag 4;#9,#8;P2;0.5h;Besprechung der Vorgehensweise
 Batuhan Seker;2026-12-11;Tag 4;#9,#8;P2;1.5h;Bootstrap von Projekt
 Tim Kral;2026-12-11;Tag 4;#9,#8;P2;1.5h;Planung der CI/CD Workflows
+Ronny Bruhin; 2026-12-11;Tag 4;-;-;1.5h; Coding Conventions festhalten (Cargo.toml, clippy.toml, rust-toolchain.toml)
