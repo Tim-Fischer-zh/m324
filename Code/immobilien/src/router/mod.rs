@@ -3,6 +3,8 @@ use axum::{
 };
 use tower_http::cors::{AllowOrigin, CorsLayer};
 
+use crate::SqlitePool;
+
 /// Returns true if the Origin header is localhost / 127.0.0.1 / [::1] on any port
 /// !TODO: Unit Tests
 fn is_localhost_origin(origin: &HeaderValue) -> bool {
@@ -40,10 +42,6 @@ fn is_localhost_origin(origin: &HeaderValue) -> bool {
 
     matches!(host, "localhost" | "127.0.0.1" | "[::1]")
 }
-
-/// Mock DB pool
-/// !TODO: Implementation with sqlx
-struct SqlitePool {}
 
 /// Shared function for workspace members implementing an axum http server.
 ///
