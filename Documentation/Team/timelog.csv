@@ -24,6 +24,9 @@ Tim Fischer;2026-12-04;Tag 3;-;-;2h;D2 bearbeitet und dokumentiert
 Tim Kral;2026-12-04;Tag 3;-;-;2h;D2 bearbeitet und dokumentiert
 Ronny Bruhin;2026-12-03;Tag 2;-;-;1h; JournaL Tag 2
 Batuhan Seker;2026-12-04;Tag 3;#4;T3;1h;T3 Theorie gelesen und Aufgaben erledigt
-Team;2026-12-11;Tag 4;#9;P2;1h;Brainstorming für die Umsetzung
-Team;2026-12-11;Tag 4;#9;P2;1h;Informierung und Planung
-Team;2026-12-11;Tag 4;#9,#8;P2;2h;Architektur gestaltung, Besprechung und bootstrap von Projekt
+Team;2026-12-11;Tag 4;#9;P2;0.5h;Informierung und Planung
+Team;2026-12-11;Tag 4;#9;P2;0.5h;Brainstorming für die Umsetzung
+Team;2026-12-11;Tag 4;#9,#8;P2;1h;Architekturplanung
+Team;2026-12-11;Tag 4;#9,#8;P2;0.5h;Besprechung der Vorgehensweise
+Batuhan Seker;2026-12-11;Tag 4;#9,#8;P2;1.5h;Bootstrap von Projekt
+Tim Kral;2026-12-11;Tag 4;#9,#8;P2;1.5h;Planung der CI/CD Workflows
