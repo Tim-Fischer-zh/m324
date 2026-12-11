@@ -14,4 +14,4 @@ Um 8:15 wurde der heutige Tag besprochen. Batu und Ronny haben sich über die Ab
 Dann haben wir das Projekt besprochen und sind auf den Entscheid gekommen das wir für das User Interface ein TUI schreiben anstatt eine Standard Webseite. Dies fanden wir als Team eine sehr gute Idee.
 Anschliessend haben wir das Projekt besprochen wie wir die Architektur gestalten.
 Wir haben auf einem Whiteboard [teammeeting](team_meeting.png) angefangen die Services zu planen und die Struktur zu definieren. 
-Tim Kral befasste sich mit den Pipelines.
+Tim Kral befasste sich mit den Pipelines. Batu und Ronny für das Bootstrapping, Tim Fischer für die Architektur und UseCases.
