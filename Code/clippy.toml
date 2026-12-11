@@ -1,3 +1,4 @@
+# Gilt für den ganzen Workspace.
 # In Tests sind unwrap/expect/panic ok: ein Panic ist dort ein fehlgeschlagener Test.
 allow-unwrap-in-tests = true
 allow-expect-in-tests = true

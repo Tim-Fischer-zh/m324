@@ -1,3 +1,4 @@
+# Gilt für den ganzen Workspace (rustup sucht die Datei auch in übergeordneten Ordnern).
 # Gleiche Version wie rust-version in Cargo.toml.
 # rustup installiert diese Version automatisch beim ersten cargo-Befehl im Projekt.
 [toolchain]

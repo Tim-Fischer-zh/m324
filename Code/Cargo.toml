@@ -1,33 +1,40 @@
-# Microservice 1: Verwaltung von Ortschaften (User Stories 1 und 2)
-# Eigenständiges Projekt: eigenes Cargo.lock, eigene CI/CD-Pipeline (siehe Projekt5_Immobilien.md).
-# Lints sind in beiden Services identisch. Änderungen immer in beiden Cargo.toml nachziehen.
+# Workspace-Root der Immobilienplattform.
+# Gilt für beide Microservices: gleiche Edition, MSRV, Lints und Dependency-Versionen.
+# Die Services bleiben eigene Crates und werden einzeln gebaut und deployt:
+#   cargo build -p ortschaften   /   cargo build -p immobilien
 
-[package]
-name = "ortschaften"
-version = "0.1.0"
+[workspace]
+resolver = "3"
+members = ["ortschaften", "immobilien"] # explizit statt Glob: ein fehlender Ordner gibt eine klare Fehlermeldung
+
+[workspace.package]
 edition = "2024"
 rust-version = "1.97" # MSRV, synchron mit rust-toolchain.toml halten
 license = "MIT OR Apache-2.0"
 publish = false       # Applikation, wird nicht auf crates.io veröffentlicht
 
-[dependencies]
+# Gemeinsame Versionen; in den Crates: `serde = { workspace = true }`
+[workspace.dependencies]
 # axum = "..."
 # serde = { version = "1.0", features = ["derive"] }
 # thiserror = "2"
 
 # ---------------------------------------------------------------------------
 # Lints: alle auf "warn", die CI macht mit `-D warnings` Fehler daraus:
-#   cargo clippy --all-targets --all-features -- -D warnings
+#   cargo clippy --workspace --all-targets --all-features -- -D warnings
 # Lokal bleibt so das Entwickeln möglich, gemergt wird nur warnungsfrei.
+# Jedes Crate übernimmt sie mit:  [lints] workspace = true
 # ---------------------------------------------------------------------------
 
-[lints.rust]
-unsafe_code = "forbid"                                    # Freigabe nur per Teamentscheid: Wert hier ändern
-                                                          # (forbid lässt sich im Code nicht mit #[allow] aufheben)
+[workspace.lints.rust]
+unsafe_code = "forbid"                                    # Freigabe nur per Teamentscheid, und zwar hier.
+                                                          # forbid lässt sich im Code nicht mit #[allow] aufheben,
+                                                          # und ein Crate mit `workspace = true` kann keine
+                                                          # einzelnen Lints überschreiben.
 missing_docs = "warn"                                     # Jedes pub-Element dokumentiert
 rust_2018_idioms = { level = "warn", priority = -1 }
 
-[lints.clippy]
+[workspace.lints.clippy]
 # Gruppen (priority -1, damit Einzel-Lints unten sie überschreiben können)
 all = { level = "warn", priority = -1 }
 pedantic = { level = "warn", priority = -1 }              # u.a. missing_errors_doc, missing_panics_doc,
