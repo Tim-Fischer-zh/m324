@@ -1,0 +1,60 @@
+# Workspace-Root der Immobilienplattform.
+# Gilt für beide Microservices: gleiche Edition, MSRV, Lints und Dependency-Versionen.
+# Die Services bleiben eigene Crates und werden einzeln gebaut und deployt:
+#   cargo build -p ortschaften   /   cargo build -p immobilien
+
+[workspace]
+resolver = "3"
+members = ["ortschaften", "immobilien"] # explizit statt Glob: ein fehlender Ordner gibt eine klare Fehlermeldung
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.97" # MSRV, synchron mit rust-toolchain.toml halten
+license = "MIT OR Apache-2.0"
+publish = false       # Applikation, wird nicht auf crates.io veröffentlicht
+
+# Gemeinsame Versionen; in den Crates: `serde = { workspace = true }`
+[workspace.dependencies]
+# axum = "..."
+# serde = { version = "1.0", features = ["derive"] }
+# thiserror = "2"
+
+# ---------------------------------------------------------------------------
+# Lints: alle auf "warn", die CI macht mit `-D warnings` Fehler daraus:
+#   cargo clippy --workspace --all-targets --all-features -- -D warnings
+# Lokal bleibt so das Entwickeln möglich, gemergt wird nur warnungsfrei.
+# Jedes Crate übernimmt sie mit:  [lints] workspace = true
+# ---------------------------------------------------------------------------
+
+[workspace.lints.rust]
+unsafe_code = "forbid"                                    # Freigabe nur per Teamentscheid, und zwar hier.
+                                                          # forbid lässt sich im Code nicht mit #[allow] aufheben,
+                                                          # und ein Crate mit `workspace = true` kann keine
+                                                          # einzelnen Lints überschreiben.
+missing_docs = "warn"                                     # Jedes pub-Element dokumentiert
+rust_2018_idioms = { level = "warn", priority = -1 }
+
+[workspace.lints.clippy]
+# Gruppen (priority -1, damit Einzel-Lints unten sie überschreiben können)
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }              # u.a. missing_errors_doc, missing_panics_doc,
+                                                          # too_many_lines, wildcard_imports,
+                                                          # cast_possible_truncation, module_name_repetitions
+
+# Fehlerbehandlung (Ausnahmen in Tests: siehe clippy.toml)
+unwrap_used = "warn"                                      # kein unwrap() im Produktivcode
+expect_used = "allow"                                     # expect("Grund") ist erlaubt (Teamentscheid)
+panic = "warn"
+todo = "warn"
+unimplemented = "warn"
+dbg_macro = "warn"
+
+# Ausnahmen nur mit #[expect(clippy::xyz, reason = "...")]
+allow_attributes = "warn"                                 # #[expect] statt #[allow]: veraltete Ausnahmen fallen auf
+allow_attributes_without_reason = "warn"
+
+# unsafe (greift erst, wenn unsafe_code oben freigegeben wird)
+undocumented_unsafe_blocks = "warn"                       # Pflicht: // SAFETY: Kommentar
+
+# Pedantic-Lints, die das Team bewusst lockert (Entscheid im Styleguide dokumentieren)
+must_use_candidate = "allow"                              # zu laut für Applikationscode
