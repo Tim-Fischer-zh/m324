@@ -1,0 +1,53 @@
+# Microservice 1: Verwaltung von Ortschaften (User Stories 1 und 2)
+# Eigenständiges Projekt: eigenes Cargo.lock, eigene CI/CD-Pipeline (siehe Projekt5_Immobilien.md).
+# Lints sind in beiden Services identisch. Änderungen immer in beiden Cargo.toml nachziehen.
+
+[package]
+name = "ortschaften"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97" # MSRV, synchron mit rust-toolchain.toml halten
+license = "MIT OR Apache-2.0"
+publish = false       # Applikation, wird nicht auf crates.io veröffentlicht
+
+[dependencies]
+# axum = "..."
+# serde = { version = "1.0", features = ["derive"] }
+# thiserror = "2"
+
+# ---------------------------------------------------------------------------
+# Lints: alle auf "warn", die CI macht mit `-D warnings` Fehler daraus:
+#   cargo clippy --all-targets --all-features -- -D warnings
+# Lokal bleibt so das Entwickeln möglich, gemergt wird nur warnungsfrei.
+# ---------------------------------------------------------------------------
+
+[lints.rust]
+unsafe_code = "forbid"                                    # Freigabe nur per Teamentscheid: Wert hier ändern
+                                                          # (forbid lässt sich im Code nicht mit #[allow] aufheben)
+missing_docs = "warn"                                     # Jedes pub-Element dokumentiert
+rust_2018_idioms = { level = "warn", priority = -1 }
+
+[lints.clippy]
+# Gruppen (priority -1, damit Einzel-Lints unten sie überschreiben können)
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }              # u.a. missing_errors_doc, missing_panics_doc,
+                                                          # too_many_lines, wildcard_imports,
+                                                          # cast_possible_truncation, module_name_repetitions
+
+# Fehlerbehandlung (Ausnahmen in Tests: siehe clippy.toml)
+unwrap_used = "warn"                                      # kein unwrap() im Produktivcode
+expect_used = "allow"                                     # expect("Grund") ist erlaubt (Teamentscheid)
+panic = "warn"
+todo = "warn"
+unimplemented = "warn"
+dbg_macro = "warn"
+
+# Ausnahmen nur mit #[expect(clippy::xyz, reason = "...")]
+allow_attributes = "warn"                                 # #[expect] statt #[allow]: veraltete Ausnahmen fallen auf
+allow_attributes_without_reason = "warn"
+
+# unsafe (greift erst, wenn unsafe_code oben freigegeben wird)
+undocumented_unsafe_blocks = "warn"                       # Pflicht: // SAFETY: Kommentar
+
+# Pedantic-Lints, die das Team bewusst lockert (Entscheid im Styleguide dokumentieren)
+must_use_candidate = "allow"                              # zu laut für Applikationscode
