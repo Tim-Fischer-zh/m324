@@ -22,7 +22,7 @@ Team;2026-12-04;Tag 3;-;-;1h;Experiment Kanban-Schiffe (Push/Pull)
 Team;2026-12-04;Tag 3;-;-;1h;Besprechung (Wissensaustausch T1 & T2)
 Tim Fischer;2026-12-04;Tag 3;-;-;2h;D2 bearbeitet und dokumentiert
 Tim Kral;2026-12-04;Tag 3;-;-;2h;D2 bearbeitet und dokumentiert
-Ronny Bruhin;2026-12-03;Tag 2;-;-;1h; JournaL Tag 2
+Ronny Bruhin;2026-12-03;Tag 3;-;-;1h; Journal Tag 3
 Batuhan Seker;2026-12-04;Tag 3;#4;T3;1h;T3 Theorie gelesen und Aufgaben erledigt
 Team;2026-12-11;Tag 4;#9;P2;0.5h;Informierung und Planung
 Team;2026-12-11;Tag 4;#9;P2;0.5h;Brainstorming für die Umsetzung
@@ -32,5 +32,7 @@ Batuhan Seker;2026-12-11;Tag 4;#9,#8;P2;1.5h;Bootstrap von Projekt
 Tim Kral;2026-12-11;Tag 4;#9,#8;P2;1.5h;Planung der CI/CD Workflows
 Ronny Bruhin; 2026-12-11;Tag 4;-;-;1.5h; Coding Conventions festhalten (Cargo.toml, clippy.toml, rust-toolchain.toml)
 Tim Fischer;2026-12-11;Tag 4;#9,#8;P2;1.5h;In die Rust Dokumentation eingelesen, da ich noch nie Rust verwendet habe. Architekturplanung
-Batuhan Seker; 2026-12-18;Tag 6;#10;-;1h;Erstellen von Workspace mit einer geteilten Bibliothek.
-Batuhan Seker; 2026-12-18;Tag 6;-;T3;0.5h;Nachtragen von Punkt 5.
+Team;2026-12-18;Tag 5;-;-;1h;Besprechung der Vorgehensweise
+Batuhan Seker; 2026-12-18;Tag 5;#10;-;1h;Erstellen von Workspace mit einer geteilten Bibliothek.
+Batuhan Seker; 2026-12-18;Tag 5;-;T3;0.5h;Nachtragen von Punkt 5.
+Ronny Bruhin;2026-12-18;Tag 5; 
