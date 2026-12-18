@@ -1,11 +1,11 @@
 # Workspace-Root der Immobilienplattform.
-# Gilt für beide Microservices: gleiche Edition, MSRV, Lints und Dependency-Versionen.
+# Services können auf gemeinsamen Code in shared zugreifen.
 # Die Services bleiben eigene Crates und werden einzeln gebaut und deployt:
 #   cargo build -p ortschaften   /   cargo build -p immobilien
 
 [workspace]
 resolver = "3"
-members = ["ortschaften", "immobilien"] # explizit statt Glob: ein fehlender Ordner gibt eine klare Fehlermeldung
+members = ["shared", "immobilien", "ortschaften"]
 
 [workspace.package]
 edition = "2024"
@@ -13,11 +13,14 @@ rust-version = "1.97" # MSRV, synchron mit rust-toolchain.toml halten
 license = "MIT OR Apache-2.0"
 publish = false       # Applikation, wird nicht auf crates.io veröffentlicht
 
-# Gemeinsame Versionen; in den Crates: `serde = { workspace = true }`
 [workspace.dependencies]
-# axum = "..."
-# serde = { version = "1.0", features = ["derive"] }
-# thiserror = "2"
+# extern
+axum       = "0.8"
+tokio      = { version = "1", features = ["macros", "rt-multi-thread", "net"] }
+tower-http = { version = "0.7", features = ["cors"] }
+
+# intern
+shared = { path = "shared" }
 
 # ---------------------------------------------------------------------------
 # Lints: alle auf "warn", die CI macht mit `-D warnings` Fehler daraus:
