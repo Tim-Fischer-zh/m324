@@ -2,3 +2,4 @@
 .~lock.*
 Code/**/target/
 Code/**/Cargo.lock
+*~$*
