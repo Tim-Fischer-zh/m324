@@ -1,0 +1,18 @@
+# Microservice 1: Verwaltung von Ortschaften (User Stories 1 und 2)
+# Edition, MSRV, Lizenz und Lints kommen aus dem Workspace-Root (../Cargo.toml).
+
+[package]
+name = "ortschaften"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+axum = { workspace = true }
+tokio = { workspace = true }
+tower-http = { workspace = true }
+
+[lints]
+workspace = true
