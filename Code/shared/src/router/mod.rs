@@ -10,7 +10,7 @@ use tower_http::cors::{AllowOrigin, CorsLayer};
 use crate::{db::DbPool, handlers::health};
 
 /// Returns true if the Origin header is `localhost`, `127.0.0.1` or `[::1]` on any port.
-fn is_localhost_origin(origin: &HeaderValue) -> bool {
+pub fn is_localhost_origin(origin: &HeaderValue) -> bool {
     let Ok(origin) = origin.to_str() else {
         return false;
     };
@@ -75,43 +75,4 @@ pub fn routes(pool: DbPool, routes: Router<DbPool>) -> Router {
         .merge(routes)
         .layer(cors_layer)
         .with_state(pool)
-}
-
-#[cfg(test)]
-mod tests {
-    use super::*;
-
-    fn hv(s: &str) -> HeaderValue {
-        HeaderValue::from_str(s).unwrap()
-    }
-
-    #[test]
-    fn accepts_localhost_variants() {
-        for o in [
-            "http://localhost",
-            "http://localhost:5173",
-            "https://127.0.0.1:8080",
-            "http://[::1]",
-            "http://[::1]:3000",
-        ] {
-            assert!(is_localhost_origin(&hv(o)), "{o}");
-        }
-    }
-
-    #[test]
-    fn rejects_other_origins() {
-        for o in [
-            "http://example.com",
-            "http://localhost.evil.com",
-            "http://localhost:",
-            "http://localhost:abc",
-            "http://localhost/path",
-            "ftp://localhost",
-            "localhost",
-            "http://[::1",
-            "http://[::2]:3000",
-        ] {
-            assert!(!is_localhost_origin(&hv(o)), "{o}");
-        }
-    }
 }
