@@ -2,7 +2,7 @@
 
 Die Immobilienplattform besteht aus zwei eigenständigen Mikroservices und
 einer TUI als Benutzeroberfläche. Die Mikroservices und ihre Datenbanken
-laufen im Docker Stack, die TUI läuft ausserhalb.
+laufen im [Docker Stack](docker-stack.md), die TUI läuft ausserhalb.
 
 ![Architektur](Architektur.png)
 
@@ -28,6 +28,9 @@ Beide Mikroservices sind gleich aufgebaut und in Rust geschrieben.
 | **Rust HTTP-Server** | Axum mit Controllern, stellt die HTTP-Endpoints bereit |
 | **Business Layer** | Validierung und Geschäftslogik |
 | **Model / Repository** | Datenmodell und Zugriff auf die eigene Datenbank |
+
+Felder, Typen und Prüfregeln beider Services stehen im
+[Datenmodell](data-model.md).
 
 ## Kommunikation
 

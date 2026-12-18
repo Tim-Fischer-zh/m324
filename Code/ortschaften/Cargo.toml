@@ -9,7 +9,12 @@ publish.workspace = true
 [dependencies]
 shared.workspace = true
 axum.workspace = true
+chrono.workspace = true
+serde.workspace = true
 tokio.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
 
 [lints]
 workspace = true
