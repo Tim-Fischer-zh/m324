@@ -1,19 +1,20 @@
-use axum::{Router, routing::get};
+//! Microservice 2: Immobilien (US 3).
+//!
+//! Listens on `0.0.0.0:$PORT` (default 3000). `GET /health` and CORS come from `shared`.
 
-use crate::handlers::health;
+use axum::Router;
+use shared::{db::DbPool, router};
 
-pub mod handlers;
-pub mod router;
-
-/// Mock DB pool
-/// !TODO: Implementation with sqlx
-struct SqlitePool {}
+/// Port used when the `PORT` environment variable is not set.
+const DEFAULT_PORT: &str = "3000";
 
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn std::error::Error>> {
-    let app = router::routes(SqlitePool {}, Router::new().route("/health", get(health)));
+    // TODO: service-specific routes under /immobilien
+    let app = router::routes(DbPool {}, Router::new());
 
-    let listener = tokio::net::TcpListener::bind("0.0.0.0:3000").await?;
+    let port = std::env::var("PORT").unwrap_or_else(|_| DEFAULT_PORT.to_owned());
+    let listener = tokio::net::TcpListener::bind(format!("0.0.0.0:{port}")).await?;
     axum::serve(listener, app).await?;
     Ok(())
 }

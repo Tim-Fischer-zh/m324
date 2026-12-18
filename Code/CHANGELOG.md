@@ -10,3 +10,17 @@ Versionierung hält sich an das
 
 ## [Unreleased]
 
+### Added
+
+- Crate `ortschaften` (Mikroservice 1) als eigenes Binary im Workspace.
+- Unit Tests für die CORS-Prüfung `is_localhost_origin`.
+- Port per Umgebungsvariable `PORT` (Standard: immobilien 3000, ortschaften 3001).
+
+### Changed
+
+- Gemeinsame axum-Logik (Router mit CORS, `/health`, DB-Pool) aus `immobilien`
+  in die Workspace-Library `shared` verschoben; beide Services nutzen sie.
+- Dependency-Versionen, Edition, MSRV und Lints zentral im Workspace-`Cargo.toml`.
+- `Cargo.lock` wird versioniert (reproduzierbare Builds in CI).
+- Mock-Pool `SqlitePool` in `DbPool` umbenannt (Datenbank wird Postgres).
+
