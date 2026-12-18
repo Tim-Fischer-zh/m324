@@ -76,6 +76,22 @@
     - Trunk-Based Development ist am nächsten an der Idee von CI, weil jede Änderung mindestens einmal täglich integriert wird.
     - Der Nachteil ist, dass es viel Disziplin und gute automatisierte Tests braucht. Sonst ist `main` schnell kaputt.
 
+## 5. Wie kann man Commits und Branches und User Stories verknüpfen?
+
+- Warum ist es sinnvoll, Codeänderungen mit User Stories zu verknüpfen?
+    - **Kontext**: Man sieht nicht nur was geändert wurde, sonder auch _warum_. Hilft bei Reviews und Debugging.
+    - **Rückverfolgbarkeit**: Bei Fehlern findet man schnell die zuständigen Commits und Branches.
+- Welche Praktiken und Namenskonventionen können helfen, diese Verknüpfung effektiv umzusetzen?
+    - **Branch-Namen**: `feature/MOB-123-login-form` (Typ/Ticket-ID/Beschreibung).
+    - Eine Story pro Branch: kurze, klar zuordenbare Branches
+    - PRs referenzieren die Story: z. B. Closes #123 → Ticket-Status ändert sich automatisch beim Mergen
+    - Conventional Commits: feat:, fix: → automatische Changelogs
+- Wie unterstützen Tools die Verbindung zwischen Aufgabenmanagement und Code-Repositorie
+    - Integrationen: Jira/GitHub/GitLab sind verknüpfbar; Branches direkt aus Tickets erstellen, Commits/PRs werden automatisch zugeordnet.
+    - Automatische Status-Updates: Bei PR-Eröffnung/Merge wandert das Ticket z. B. zu «In Review» oder «Done».
+    - Traceability-Reports: Man sieht, welche Tickets von welchen Commits betroffen sind (nützlich für Audits/Release Notes).
+    - CI/CD-Rückkopplung: Pipelines pro Branch/Ticket triggern und Build-Status im Ticket melden.
+
 ## Quellen
 
 [^1]: Atlassian, Max Rehkopf, Zugriff 04.12.2026, [https://www.atlassian.com/de/continuous-delivery/continuous-integration](https://www.atlassian.com/de/continuous-delivery/continuous-integration)
