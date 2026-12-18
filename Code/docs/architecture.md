@@ -29,6 +29,9 @@ Beide Mikroservices sind gleich aufgebaut und in Rust geschrieben.
 | **Business Layer** | Validierung und Geschäftslogik |
 | **Model / Repository** | Datenmodell und Zugriff auf die eigene Datenbank |
 
+Felder, Typen und Prüfregeln beider Services stehen im
+[Datenmodell](data-model.md).
+
 ## Kommunikation
 
 | Von | Nach | Protokoll | Zweck |

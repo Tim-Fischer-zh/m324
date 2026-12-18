@@ -15,6 +15,7 @@ Versionierung hält sich an das
 - Crate `ortschaften` (Mikroservice 1) als eigenes Binary im Workspace.
 - Unit Tests für die CORS-Prüfung `is_localhost_origin`.
 - Port per Umgebungsvariable `PORT` (Standard: immobilien 3000, ortschaften 3001).
+- Datenmodell Ortschaft und Immobilie mit Validierung und Migration (#14, #17).
 
 ### Changed
 
