@@ -14,6 +14,7 @@
 ### Zeiteinträge
 
 Siehe [timelog.csv](Documentation/Team/timelog.csv).
+Als Gantt-Diagramm pro Modultag: als Excel: [gantt.xlsx](Documentation/Team/gantt.xlsx).
 
 ## Theorieinhalte
  > Gruppen Abgabe
